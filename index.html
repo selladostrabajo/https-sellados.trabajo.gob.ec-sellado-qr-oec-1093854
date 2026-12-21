@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ministerio del Trabajo</title>
+
+    <!-- Fuentes e íconos -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f8f8;
+            color: #212121;
+        }
+
+        /* Encabezado */
+        .header {
+            background-color: #124657;
+            width: 100%;
+            height: 90px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            padding: 0;
+            border-top: 3px solid #86aab0;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+        }
+
+        .header img {
+            width: 360px;
+            max-width: 100%;
+            height: 72px;
+            object-fit: contain;
+            object-position: left center;
+            display: block;
+        }
+
+        /* Tarjeta principal */
+        .card {
+            width: 362px;
+            max-width: calc(100% - 24px);
+            margin: 17px auto 30px;
+            background-color: #f8f8f8;
+            border-radius: 4px 4px 0 0;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.20);
+            overflow: hidden;
+        }
+
+        /* Encabezado de la tarjeta */
+        .card-header {
+            min-height: 58px;
+            background-color: #e7e9eb;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 18px 12px 15px;
+            font-size: 12px;
+            font-weight: 400;
+            color: #212121;
+        }
+
+        .card-header .material-icons {
+            font-size: 30px;
+            color: #124657;
+        }
+
+        /* Filas de información */
+        .info-item {
+            display: flex;
+            align-items: center;
+            padding: 8px 10px;
+            min-height: 62px;
+            gap: 10px;
+        }
+
+        /* Íconos laterales */
+        .info-item .material-icons {
+            flex-shrink: 0;
+            width: 28px;
+            font-size: 30px;
+            color: #124657;
+            text-align: center;
+        }
+
+        /* Contenido de cada fila */
+        .info-item .content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            flex: 1;
+            min-width: 0;
+            align-self: stretch;
+            border-bottom: 1px solid #d8d8d8;
+            padding: 4px 0;
+            line-height: 1.2;
+        }
+
+        .info-item:last-child .content {
+            border-bottom: none;
+        }
+
+        /* Datos principales */
+        .info-item .title {
+            font-size: 12px;
+            font-weight: 700;
+            color: #262626;
+            overflow-wrap: break-word;
+        }
+
+        /* Descripciones */
+        .info-item .subtitle {
+            font-size: 12px;
+            font-weight: 400;
+            color: #333333;
+            margin-top: 3px;
+        }
+
+        /* Fila del esquema */
+        .info-item.esquema {
+            min-height: 78px;
+        }
+
+        /* Adaptación para celulares */
+        @media (max-width: 480px) {
+            .header {
+                height: 80px;
+            }
+
+            .header img {
+                max-width: 100%;
+                height: auto;
+                max-height: 68px;
+            }
+
+            .card {
+                margin-top: 17px;
+                width: 362px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Encabezado -->
+    <header class="header">
+        <img
+            src="https://sellados.trabajo.gob.ec/sellado/images/baner.jpg"
+            alt="Ministerio del Trabajo"
+        >
+    </header>
+
+    <!-- Tarjeta de información -->
+    <main class="card">
+
+        <div class="card-header">
+            <span>Organismo Evaluador de la Conformidad</span>
+            <i class="material-icons">info</i>
+        </div>
+
+        <!-- Organismo evaluador -->
+        <div class="info-item">
+            <i class="material-icons">how_to_reg</i>
+            <div class="content">
+                <span class="title">ALCIVAR LOPEZ JUAN JOSE</span>
+                <span class="subtitle">Organismo Evaluador</span>
+            </div>
+        </div>
+
+        <!-- Esquema -->
+        <div class="info-item esquema">
+            <i class="material-icons">directions_car</i>
+            <div class="content">
+                <span class="title">PREVENCIÓN DE RIESGOS LABORALES EN ACTIVIDADES DE ALTO RIESGO: CONSTRUCCIÓN Y OBRA CIVIL</span>
+                <span class="subtitle">Esquema</span>
+            </div>
+        </div>
+
+        <!-- Nombres y apellidos -->
+        <div class="info-item">
+            <i class="material-icons">account_circle</i>
+            <div class="content">
+                <span class="title">ARROYO BERNAZA ANGIE GABRIELA</span>
+                <span class="subtitle">Nombres y Apellidos</span>
+            </div>
+        </div>
+
+        <!-- Documento de identidad -->
+        <div class="info-item">
+            <i class="material-icons">credit_card</i>
+            <div class="content">
+                <span class="title">0952185072</span>
+                <span class="subtitle">Documento de Identidad</span>
+            </div>
+        </div>
+
+        <!-- Certificación -->
+        <div class="info-item">
+            <i class="material-icons">description</i>
+            <div class="content">
+                <span class="title">MDT-9230-CCL-841739</span>
+                <span class="subtitle">Certificación</span>
+            </div>
+        </div>
+
+        <!-- Vigencia -->
+        <div class="info-item">
+            <i class="material-icons">event</i>
+            <div class="content">
+                <span class="title">27/11/2026 - 27/11/2030</span>
+                <span class="subtitle">Fecha Inicio - Fecha Fin</span>
+            </div>
+        </div>
+
+    </main>
+
+</body>
+</html>
